@@ -20,6 +20,6 @@ A small, close-range enemy with low hit points. Good in swarms
 
 ## Heavy
 A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack
-* For this role, I chose the Grunt enemy from Quake
+* For this role, I chose the Ogre enemy from Quake
 
 ![R](https://user-images.githubusercontent.com/90341247/201127696-f4994b6e-cab1-497a-9e7c-041d735c1b22.png)
