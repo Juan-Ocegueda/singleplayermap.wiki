@@ -1,3 +1,5 @@
+I chose quake enemies to fulfill these basic enemy archetypes
+
 ## Ranged
 An enemy that stands still and shoots at the player
 * For this role, I chose the Scrag enemy from Quake
