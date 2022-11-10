@@ -5,4 +5,5 @@ I came up with a number of areas to match the theme of my map and each area has 
 ### Infirmary
 ### Security room
 ### Surveillance Room
+### Experiment Room
 
