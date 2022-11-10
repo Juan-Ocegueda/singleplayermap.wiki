@@ -1,4 +1,7 @@
-Spawn
-Enforcer
-Scrag
-Vore
+## Ranged
+
+## Melee
+
+## Swarmer
+
+## Heavy
