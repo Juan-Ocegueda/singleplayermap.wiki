@@ -1,15 +1,15 @@
 I came up with a number of areas to match the theme of my map and each area has its own narrative and gameplay purpose
-### Lonesome House
+### Lonesome House: No enemies
 You will stumble upon a fenced house in the woods while hunting. It looks uninhabited so you decide to take a peek inside and discover a whole underground facility. 
-### Laboratory
+### Laboratory: Close ranged enemies and ranged enemies
 This is where they run their twisted experiments on their unholy creatures.
-### Generator Room
+### Generator Room: Heavy enemies with close range enemies
 This generator powers the entire facility. Do what you must
-### Infirmary
+### Infirmary: Swarm enemies
 Of course, you need an infirmary when running experiments as people can get hurt
-### Security room
+### Security room: Heavy Enemies
 This is where security gears themselves when the experiments get fierce.
-### Surveillance Room
+### Surveillance Room: No enemies
 This is where they survey the entire facility including some other areas of interest. 
-### Firing Range
+### Firing Range: Ranged enemies
 This is where they test their weapons but also where they put their experiments on a test run. 
