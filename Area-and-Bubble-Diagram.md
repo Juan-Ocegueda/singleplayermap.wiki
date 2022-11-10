@@ -12,4 +12,11 @@ This is where security gears themselves when the experiments get fierce.
 ### Surveillance Room: No enemies
 This is where they survey the entire facility including some other areas of interest. 
 ### Firing Range: Ranged enemies
-This is where they test their weapons but also where they put their experiments on a test run. 
+This is where they test their weapons but also where they put their experiments on a test run.
+
+
+## Bubble Diagram
+
+I have made a bubble diagram to help give an understanding of how these areas interconnect and the overall flow of my map 
+
+![Untitled (1)](https://user-images.githubusercontent.com/90341247/201149880-9d33a6d9-77e5-435b-bc6a-ce27fff1b778.jpg)
