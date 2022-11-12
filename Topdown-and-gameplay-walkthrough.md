@@ -1,2 +1,4 @@
 ## Infirmary
 
+## Laboratory
+
