@@ -21,5 +21,6 @@ I am playtesting my current unlit, not fully textured map to receive feedback fr
 
 
 <img width="562" alt="Screenshot 2022-12-15 174700" src="https://user-images.githubusercontent.com/90341247/208015964-aa7be13e-d9c5-4ac8-817b-4bbe62b5c9cb.png">
+
 * I do agree that the level is a bit short
 * I will fix the enemies staying in place and making revisions on the number of weapons, ammo, etc
