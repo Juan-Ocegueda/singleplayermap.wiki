@@ -13,6 +13,13 @@ I am playtesting my current unlit, not fully textured map to receive feedback fr
 
 * Overall everyone enjoyed my map which I'm glad to see
 
-![Uploading Screenshot 2022-12-15 174542.png…]()
+<img width="514" alt="Screenshot 2022-12-15 174542" src="https://user-images.githubusercontent.com/90341247/208015930-8972b507-78d1-47b6-a674-ed91cff1a0f6.png">
+
+
 * I did decrease the number of enemies before i did this playtest because i thought it felt too cluttered but these ratings say otherwise
 
+
+
+<img width="562" alt="Screenshot 2022-12-15 174700" src="https://user-images.githubusercontent.com/90341247/208015964-aa7be13e-d9c5-4ac8-817b-4bbe62b5c9cb.png">
+* I do agree that the level is a bit short
+* I will fix the enemies staying in place and making revisions on the number of weapons, ammo, etc
