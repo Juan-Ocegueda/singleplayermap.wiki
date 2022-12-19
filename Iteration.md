@@ -15,3 +15,14 @@ For Starters I have added two other areas as I felt my level was too short.
 * Second room added to lower level
 * Players have to travel vertically to a vent to get to boss arena
 
+### Revised Lobby
+
+<img width="1128" alt="old lobby" src="https://user-images.githubusercontent.com/90341247/208333061-e7f093ef-a724-4444-80de-3220d5b6af30.png">
+
+* Before
+
+<img width="1088" alt="lobby" src="https://user-images.githubusercontent.com/90341247/208333115-9d488c0d-2630-4429-921c-f0ec69fc0400.png">
+
+* After (Removed door to patient rooms)
+
+
