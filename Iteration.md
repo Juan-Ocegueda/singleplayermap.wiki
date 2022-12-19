@@ -35,5 +35,6 @@ For Starters I have added two other areas as I felt my level was too short.
 
 <img width="1109" alt="boss" src="https://user-images.githubusercontent.com/90341247/208335497-2680323e-9721-4bee-92d6-6320784e6a27.png">
 * After (fixed movement and added little platform)
+* Added door that opens when you defeat the boss
 
 
