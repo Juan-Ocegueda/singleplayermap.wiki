@@ -9,3 +9,9 @@ For Starters I have added two other areas as I felt my level was too short.
 * First room I added to my lower level 
 * Player needs to go into the room to turn off power to open a door
 
+
+<img width="1108" alt="utility" src="https://user-images.githubusercontent.com/90341247/208332801-dfab419b-136d-403d-839b-2b73ae7b5425.png">
+
+* Second room added to lower level
+* Players have to travel vertically to a vent to get to boss arena
+
