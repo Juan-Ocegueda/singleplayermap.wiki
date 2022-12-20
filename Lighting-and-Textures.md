@@ -26,4 +26,4 @@ Since my level is an infirmary, I wanted to have white walls as that's what you 
 <img width="1114" alt="Screenshot_20221218_073609" src="https://user-images.githubusercontent.com/90341247/208582779-b291e804-60b5-4aa7-8038-be7b875ac8e6.png">
 * Ruined Patient rooms
 <img width="1113" alt="lobby2" src="https://user-images.githubusercontent.com/90341247/208583042-4c6a9506-6ad4-4945-bf92-16780b0e923f.png">
-* Lobby
+* Lobby which shows first encounter
